@@ -85,6 +85,8 @@
                 case 2:
                 printf("Voltando ao menu principal...\n");
             break;
+                default:
+                printf("Opção inválida.\n");
                 }
              }
         return 0;
